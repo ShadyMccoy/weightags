@@ -309,7 +309,7 @@ Figma frame links are placeholders — to be filled in once the canonical frames
 
 ### Weigh tags list — receiver org's home view
 
-![Weigh tags list](mockups/01-list.png)
+![Weigh tags list](design/mockups/01-list.png)
 
 Logged in as Jessica Miller at Heartland Grain Co. Seven mock weigh tags across the full state spectrum (Matched, Review, Pending Receiver, Resolved, Invoiced, Disputed). Figma frame: *[to add]*
 
@@ -325,7 +325,7 @@ Design decisions visible:
 
 ### Weigh tag detail — clean match (`WT-2026-0527-001`)
 
-![Matched detail](mockups/02-detail-matched.png)
+![Matched detail](design/mockups/02-detail-matched.png)
 
 Both parties' tags joined, deltas within tolerance, status auto-matched. Figma frame: *[to add]*
 
@@ -340,7 +340,7 @@ Design decisions visible:
 
 ### Weigh tag detail — review needed (`WT-2026-0527-002`, Soybeans, −0.74% net)
 
-![Review detail](mockups/03-detail-review.png)
+![Review detail](design/mockups/03-detail-review.png)
 
 Both parties posted; net delta −0.74% exceeds the 0.5% tolerance; awaiting human action. Figma frame: *[to add]*
 
@@ -354,7 +354,7 @@ Design decisions visible:
 
 ### Weigh tag detail — disputed (`WT-2026-0527-004`, Milo, −2.11%)
 
-![Disputed detail](mockups/04-detail-disputed.png)
+![Disputed detail](design/mockups/04-detail-disputed.png)
 
 A formal dispute filed; receiver's scale recalibrated that morning; sender requests third-party verification. Figma frame: *[to add]*
 
